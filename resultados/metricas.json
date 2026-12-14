@@ -43,7 +43,7 @@
       "precision": 0.8805,
       "sensibilidad": 0.7277,
       "F1": 0.7968,
-      "AUC": 0.9494
+      "AUC": 0.9495
     },
     {
       "modelo": "Bosque aleatorio (200 arboles)",
