@@ -1,0 +1,25 @@
+columna,tipo,descripcion,origen_del_dato
+id_viaje,entero,Identificador del viaje (1 a 8000),Generado
+fecha,fecha AAAA-MM-DD,"Dia del viaje, entre el 12-ene y el 14-jun de 2026",Simulado
+dia_semana,texto,"lunes ... domingo, calculado de la fecha",Derivado
+fin_de_semana,0/1,1 si es sabado o domingo,Derivado
+hora,entero 5-22,Hora de salida; mas viajes en los picos de 6-8 y 17-19,Simulado
+hora_pico,0/1,"1 si la hora es 6, 7, 8, 17, 18 o 19 y es dia habil",Derivado
+lluvia,0/1,1 si llovia; probabilidad 45 % en abril-mayo y 22 % en otros meses,Simulado
+evento_especial,0/1,"1 si hubo partido, concierto o manifestacion (3 % de los viajes)",Simulado
+origen,texto,Estacion de origen (red de 69 estaciones de la Actividad 2),Simulado (pesos por tipo de estacion)
+destino,texto,Estacion de destino,Simulado (mas destinos en centro y norte)
+zona_origen,sur/centro/norte,Zona de la estacion de origen (sur: calle < 0; centro: hasta la calle 45),Derivado de estaciones.csv
+zona_destino,sur/centro/norte,Zona de la estacion de destino,Derivado de estaciones.csv
+origen_es_portal,0/1,1 si el origen es un portal,Derivado
+troncales_origen,texto,Troncales que pasan por la estacion de origen (separadas por |),Derivado
+sentido_cargado,0/1,"1 si el viaje va en el sentido congestionado del pico (manana hacia el centro/norte, tarde hacia el sur)",Derivado
+tiempo_estimado_min,decimal,"Tiempo de la ruta calculada con A* (Actividad 2), sin esperas",Sistema A*
+distancia_km,decimal,Distancia recorrida por la ruta de A*,Sistema A*
+n_estaciones,entero,Numero de tramos entre estaciones de la ruta,Sistema A*
+n_transbordos,entero,Transbordos reales de la ruta (bajarse y tomar otro bus),Sistema A*
+troncal_principal,a/b/d/e/f/h,Troncal en la que se hace la mayor parte del viaje,Sistema A*
+usa_caracas,0/1,1 si la ruta usa la troncal Caracas (A o H),Sistema A*
+tiempo_real_min,decimal,OBJETIVO de regresion: tiempo real simulado del viaje en minutos,Simulado (ver supuestos)
+retraso_min,decimal,tiempo_real_min - tiempo_estimado_min (no se usa como entrada),Derivado
+demora_alta,0/1,OBJETIVO de clasificacion: 1 si retraso_min >= 12,Derivado
