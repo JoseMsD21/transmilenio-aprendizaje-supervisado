@@ -1,0 +1,109 @@
+{
+  "n_viajes": 8000,
+  "n_entrenamiento": 6400,
+  "n_prueba": 1600,
+  "proporcion_demora_alta": 0.2595,
+  "arbol_clasificador_mejores_parametros": {
+    "max_depth": 6,
+    "min_samples_leaf": 10
+  },
+  "arbol_clasificador_f1_validacion_cruzada": 0.7846706065369291,
+  "arbol_regresor_mejores_parametros": {
+    "max_depth": 10,
+    "min_samples_leaf": 10
+  },
+  "clasificacion": [
+    {
+      "modelo": "Arbol de decision (ajustado)",
+      "exactitud": 0.8969,
+      "precision": 0.8511,
+      "sensibilidad": 0.7301,
+      "F1": 0.786,
+      "AUC": 0.9354
+    },
+    {
+      "modelo": "Linea base (clase mayoritaria)",
+      "exactitud": 0.7406,
+      "precision": 0.0,
+      "sensibilidad": 0.0,
+      "F1": 0.0,
+      "AUC": 0.5
+    },
+    {
+      "modelo": "Regresion logistica",
+      "exactitud": 0.9,
+      "precision": 0.8346,
+      "sensibilidad": 0.7663,
+      "F1": 0.799,
+      "AUC": 0.9499
+    },
+    {
+      "modelo": "K vecinos (k = 15)",
+      "exactitud": 0.9038,
+      "precision": 0.8805,
+      "sensibilidad": 0.7277,
+      "F1": 0.7968,
+      "AUC": 0.9494
+    },
+    {
+      "modelo": "Bosque aleatorio (200 arboles)",
+      "exactitud": 0.8975,
+      "precision": 0.8724,
+      "sensibilidad": 0.7084,
+      "F1": 0.7819,
+      "AUC": 0.9513
+    },
+    {
+      "modelo": "Arbol legible (profundidad 3)",
+      "exactitud": 0.8738,
+      "precision": 0.8959,
+      "sensibilidad": 0.5807,
+      "F1": 0.7047,
+      "AUC": 0.9022
+    }
+  ],
+  "regresion": [
+    {
+      "modelo": "Linea base: estimado de A* (Actividad 2)",
+      "MAE_min": 9.4679,
+      "RMSE_min": 13.4578,
+      "R2": 0.7298
+    },
+    {
+      "modelo": "Arbol de regresion (ajustado)",
+      "MAE_min": 3.6858,
+      "RMSE_min": 5.096,
+      "R2": 0.9613
+    },
+    {
+      "modelo": "Regresion lineal",
+      "MAE_min": 3.9242,
+      "RMSE_min": 5.2275,
+      "R2": 0.9592
+    },
+    {
+      "modelo": "Bosque aleatorio (200 arboles)",
+      "MAE_min": 3.2688,
+      "RMSE_min": 4.5149,
+      "R2": 0.9696
+    }
+  ],
+  "matriz_confusion_arbol": {
+    "VN": 1132,
+    "FP": 53,
+    "FN": 112,
+    "VP": 303
+  },
+  "importancia_variables_arbol": {
+    "sentido_cargado": 0.4422,
+    "tiempo_estimado_min": 0.2291,
+    "lluvia": 0.0874,
+    "hora_pico": 0.0729,
+    "n_transbordos": 0.064,
+    "evento_especial": 0.0496,
+    "distancia_km": 0.0285,
+    "dia_semana_sabado": 0.006,
+    "hora": 0.0042,
+    "n_estaciones": 0.0039
+  }
+}
